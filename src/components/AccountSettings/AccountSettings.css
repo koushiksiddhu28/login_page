@@ -1,0 +1,85 @@
+.account-settings-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  padding: 40px 32px;
+  max-width: 480px;
+  width: 100%;
+}
+
+.account-settings__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1D1D1D;
+  margin-bottom: 0;
+}
+
+.account-settings__divider {
+  height: 1px;
+  background: #E6E6E6;
+  margin: 20px 0;
+}
+
+.account-settings__profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.account-settings__avatar-wrapper {
+  position: relative;
+}
+
+.account-settings__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #F0F0F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.account-settings__avatar-initials {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #7B2EFE;
+}
+
+.account-settings__avatar-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background: #7B2EFE;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-settings__info {
+  flex: 1;
+}
+
+.account-settings__name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1D1D1D;
+  margin-bottom: 4px;
+}
+
+.account-settings__email {
+  font-size: 0.875rem;
+  color: #6A6A6A;
+}
+
+.account-settings__description {
+  font-size: 0.875rem;
+  color: #6A6A6A;
+  line-height: 1.6;
+  margin-top: 8px;
+}

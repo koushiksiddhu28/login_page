@@ -1,0 +1,35 @@
+.form-input {
+  margin-bottom: 20px;
+}
+
+.form-input__label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #8A40EE;
+  margin-bottom: 8px;
+}
+
+.form-input__asterisk {
+  color: #FF6B00;
+  margin-left: 2px;
+}
+
+.form-input__input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #E6E6E6;
+  border-radius: 5px;
+  font-size: 1rem;
+  background: #FFFFFF;
+  color: #1D1D1D;
+}
+
+.form-input__input::placeholder {
+  color: #999999;
+}
+
+.form-input__input:focus {
+  outline: none;
+  border-color: #8A40EE;
+}

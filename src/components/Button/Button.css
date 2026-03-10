@@ -1,0 +1,38 @@
+.btn {
+  width: 100%;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:active {
+  opacity: 0.95;
+}
+
+.btn--primary {
+  background-color: #7B2EFE;
+  color: #FFFFFF;
+}
+
+.btn--secondary {
+  background-color: #E8DDFE;
+  color: #7B2EFE;
+}
+
+.btn--disabled {
+  background-color: #D9D9D9;
+  color: #FFFFFF;
+  cursor: not-allowed;
+}
+
+.btn--disabled:hover {
+  opacity: 1;
+}

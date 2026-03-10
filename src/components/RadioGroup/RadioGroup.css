@@ -1,0 +1,35 @@
+.radio-group {
+  margin-bottom: 28px;
+}
+
+.radio-group__label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1D1D1D;
+  margin-bottom: 12px;
+}
+
+.radio-group__options {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-group__option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.radio-group__input {
+  width: 20px;
+  height: 20px;
+  accent-color: #7B2EFE;
+  cursor: pointer;
+}
+
+.radio-group__text {
+  font-size: 0.9375rem;
+  color: #1D1D1D;
+}
